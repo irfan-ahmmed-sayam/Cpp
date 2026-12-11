@@ -1,0 +1,43 @@
+#include <iostream>
+using namespace std;
+// Monday , Tuesday, Wednesday, Thursday, Friday, Saturday, and Sunday
+
+int main (){
+    int n;
+    cout<<"Enter the day in number : ";
+    cin>>n;
+    
+    switch(n){
+        case(1):{
+            cout<<"Saturday";
+            break;
+        }
+        case(2):{
+            cout<<"Sunday";
+            break;
+        }
+        case(3):{
+            cout<<"Monday";
+            break;
+        }
+        case(4):{
+            cout<<"Tuesday";
+            break;
+        }
+        case(5):{
+            cout<<"Wednesday";
+            break;
+        }
+        case(6):{
+            cout<<"Thursday";
+            break;
+        }
+        case(7):{
+            cout<<"Friday";
+            break;
+        }
+        default:{
+            cout<<"The input is (1-7) not this";
+        }
+    }
+}
